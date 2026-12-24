@@ -18,6 +18,8 @@ network:
     - awesome-copilot.github.com
 engine: copilot-sdk
 tools:
+  edit:
+  web-fetch:
   github:
     mode: gh-proxy
     toolsets: [default]
